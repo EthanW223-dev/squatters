@@ -2,6 +2,16 @@
 
 A co-op horror game for one to four players on Windows.
 
+## What it is
+
+You and up to three friends squat in a boarded-up house. Break into the neighbours' houses, take what's worth something, bring it back to the trap house, and leave town by bus once the stash is full.
+
+- A different neighbourhood every game, with 70 to 100 houses, and you can get into every one of them.
+- Lights and a TV mean somebody's home. Noise wakes them. Some call the cops, some come at you, some have a gun.
+- After midnight, somebody else walks the streets.
+
+It has jump scares, flickering lights, violence and guns.
+
 ## Play
 
 1. Open the [latest version](https://github.com/EthanW223-dev/squatters/releases/latest) and download `SquattersLauncher.exe`.
@@ -18,4 +28,7 @@ Everyone starts the game with the launcher, so you all have the same version. On
 
 - People and their movement: [Microsoft Rocketbox](https://github.com/microsoft/Microsoft-Rocketbox), MIT licence. The licence comes with the game.
 - Most props, trees and surfaces: [Poly Haven](https://polyhaven.com), CC0.
+- Horror sounds: [Little Robot Sound Factory](https://www.littlerobotsoundfactory.com), [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/), cut to length.
+- More sounds, from [OpenGameArt](https://opengameart.org), CC0: rubberduck, OwlishMedia, qubodup, techiew, mikeask, yorgen, WuxiaScrub, SpringySpringo, Tabasco, zer0_sol, pauliuw, primbal, psychhead_, Vinrax, TinyWorlds, Orcblood Finegold, Ogrebane, bart, AntumDeluge, laleksic.
+- Lettering: Special Elite by Astigmatic and Rock Salt by Sideshow, Apache 2.0. The licence comes with the game.
 - Made with Unity.
