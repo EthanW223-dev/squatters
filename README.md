@@ -9,9 +9,10 @@ You and up to three friends squat in a boarded-up house. Break into the neighbou
 - Start in the trap house with a pistol each, and share out the crowbar, the bat, the hatchet and the machete.
 - A different neighbourhood every game, with 70 to 100 houses, and you can get into every one of them.
 - Lights and a TV mean somebody's home, often more than one. Noise wakes them. Some call the cops, some come at you, some have a gun.
-- After midnight, somebody else walks the streets.
+- People walk the streets and drive past. Talk to them, rob them, fight them, smash up their cars. Cars don't always stop for you.
+- Something out there hears every kill. After a few it comes for you at night, faster and worse every time.
 
-It has jump scares, flickering lights, violence and guns.
+It has jump scares, flickering lights, guns, blood and gore. Not for children.
 
 ## Play
 
@@ -27,10 +28,10 @@ Everyone starts the game with the launcher, so you all have the same version. On
 
 ## Credits
 
-- People and their movement: [Microsoft Rocketbox](https://github.com/microsoft/Microsoft-Rocketbox), MIT licence. The licence comes with the game.
+- People and their movement: [Microsoft Rocketbox](https://github.com/microsoft/Microsoft-Rocketbox), MIT licence. The licence comes with the game. More movement: [Mixamo](https://www.mixamo.com) by Adobe.
 - Most props, trees and surfaces: [Poly Haven](https://polyhaven.com), CC0.
 - Horror sounds: [Little Robot Sound Factory](https://www.littlerobotsoundfactory.com), [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/), cut to length.
 - More sounds, from [OpenGameArt](https://opengameart.org), CC0: rubberduck, OwlishMedia, qubodup, techiew, mikeask, yorgen, WuxiaScrub, SpringySpringo, Tabasco, zer0_sol, pauliuw, primbal, psychhead_, Vinrax, TinyWorlds, Orcblood Finegold, Ogrebane, bart, AntumDeluge, laleksic.
-- Siren, heartbeat and car engine: Sunset Editorial Collection, USC School of Cinematic Arts, on archive.org ([sirens](https://archive.org/details/Red_Library_Sirens), [more sirens](https://archive.org/details/GOLD_TAPE_44_Sirens), [vehicles](https://archive.org/details/SSE_Library_VEHICLES), [human](https://archive.org/details/SSE_Library_HUMAN)), CC0.
+- Siren, heartbeat, cars, crashes and screams: Sunset Editorial Collection, USC School of Cinematic Arts, on archive.org ([sirens](https://archive.org/details/Red_Library_Sirens), [more sirens](https://archive.org/details/GOLD_TAPE_44_Sirens), [vehicles](https://archive.org/details/SSE_Library_VEHICLES), [human](https://archive.org/details/SSE_Library_HUMAN)), CC0.
 - Lettering: Special Elite by Astigmatic and Rock Salt by Sideshow, Apache 2.0. The licence comes with the game.
 - Made with Unity.
