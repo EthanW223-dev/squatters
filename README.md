@@ -9,8 +9,10 @@ You and up to three friends squat in a boarded-up house. Steal at night, sell it
 - Start in the trap house with a pistol each, and share out the crowbar, the bat, the hatchet and the machete.
 - By day, drive your beat-up car down the road to the pawn shop and the gas station: sell the loot, buy food, bullets and gas.
 - Come up short once and it's added to the next night. Twice in a row and it's over.
-- A different neighbourhood every game, with around 250 houses, and you can get into every one of them. Ranches, two-story houses, duplexes, basements; a rich part and a run-down part.
-- At night most people are asleep in bed. Noise wakes them. Some call the cops, some run for the gun in the nightstand. Take it first and they don't have one.
+- A different neighbourhood every game, with around 250 houses, and you can get into every one of them. Ranches, two-story houses, duplexes, basements; a rich part and a run-down part. No two furnished the same.
+- Everyone has a map (press M): where the trap house is, where you are, your friends, the car and the shops.
+- Around a hundred different things to steal, from laptops and jewellery to books, scissors and somebody's mug.
+- Somebody lives in nearly every house, and at night most of them are asleep in bed. Noise wakes them. Some call the cops, some run for the gun in the nightstand. Take it first and they don't have one.
 - Some houses have an alarm. Cut the box outside, rip out the keypad in time, or run.
 - The police come with two, armed. They search the whole house.
 - Turn on the radio, ring the doorbell, run the shower: they'll come and look.
