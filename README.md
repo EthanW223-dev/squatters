@@ -4,9 +4,11 @@ A co-op horror game for one to four players on Windows.
 
 ## What it is
 
-You and up to three friends squat in a boarded-up house. Break into the neighbours' houses, take what's worth something, bring it back to the trap house, and leave town by bus once the stash is full.
+You and up to three friends squat in a boarded-up house. Steal at night, sell it in the morning, and pay what you owe at eight. Every night you owe more. How many can you last?
 
 - Start in the trap house with a pistol each, and share out the crowbar, the bat, the hatchet and the machete.
+- By day, drive your beat-up car down the road to the pawn shop and the gas station: sell the loot, buy food, bullets and gas.
+- Come up short once and it's added to the next night. Twice in a row and it's over.
 - A different neighbourhood every game, with 70 to 100 houses, and you can get into every one of them.
 - Lights and a TV mean somebody's home, often more than one. Noise wakes them. Some call the cops, some come at you, some have a gun.
 - People walk the streets and drive past. Talk to them, rob them, fight them, smash up their cars. Cars don't always stop for you.
