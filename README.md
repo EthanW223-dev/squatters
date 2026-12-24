@@ -7,7 +7,9 @@ A co-op horror game for one to four players on Windows.
 You and up to three friends squat in a boarded-up house. Steal at night, sell it in the morning, and pay what you owe at eight. Every night you owe more. How many can you last?
 
 - Start in the trap house with a pistol each, and share out the crowbar, the bat, the hatchet and the machete.
-- By day, drive your beat-up car down the road to the pawn shop and the gas station: sell the loot, buy food, bullets and gas.
+- By day, drive your beat-up car down the road to the shops: sell the loot at the pawn shop, buy food, bullets and gas at the gas station, and fix up your place at the hardware store.
+- Make the trap house yours (press B): buy furniture, move everything around, put what you stole on the shelves. Get a storage locker, water, a workbench, or a generator for the lights and the stove.
+- Bigger backpacks, up to 20 slots. You see your own character in the inventory, wounds and all.
 - Come up short once and it's added to the next night. Twice in a row and it's over.
 - A different neighbourhood every game, with around 250 houses, and you can get into every one of them. Ranches, two-story houses, duplexes, basements; a rich part and a run-down part. No two furnished the same.
 - Everyone has a map (press M): where the trap house is, where you are, your friends, the car and the shops.
@@ -18,8 +20,10 @@ You and up to three friends squat in a boarded-up house. Steal at night, sell it
 - Turn on the radio, ring the doorbell, run the shower: they'll come and look.
 - People walk the streets and drive past. Talk to them, rob them, fight them, smash up their cars. Cars don't always stop for you.
 - Something out there hears every kill. After a few it comes for you at night, faster and worse every time. You can beat it, but it doesn't die.
+- When it comes near, every light in the house flickers. When it's inside, they all go out.
+- The game saves by itself. Go on another day, alone or with your friends. Lose, and it's gone.
 
-It has jump scares, flickering lights, guns, blood and gore. Not for children.
+**Warning: flashing lights.** They can cause seizures in some people. There's a "Softer flashing" switch in the settings. The game also has jump scares, guns, blood and gore. Not for children.
 
 ## Play
 
@@ -39,6 +43,6 @@ Everyone starts the game with the launcher, so you all have the same version. On
 - Most props, trees and surfaces: [Poly Haven](https://polyhaven.com), CC0.
 - Horror sounds: [Little Robot Sound Factory](https://www.littlerobotsoundfactory.com), [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/), cut to length.
 - More sounds, from [OpenGameArt](https://opengameart.org), CC0: rubberduck, OwlishMedia, qubodup, techiew, mikeask, yorgen, WuxiaScrub, SpringySpringo, Tabasco, zer0_sol, pauliuw, primbal, psychhead_, Vinrax, TinyWorlds, Orcblood Finegold, Ogrebane, bart, AntumDeluge, laleksic.
-- Siren, heartbeat, cars, crashes and screams: Sunset Editorial Collection, USC School of Cinematic Arts, on archive.org ([sirens](https://archive.org/details/Red_Library_Sirens), [more sirens](https://archive.org/details/GOLD_TAPE_44_Sirens), [vehicles](https://archive.org/details/SSE_Library_VEHICLES), [human](https://archive.org/details/SSE_Library_HUMAN)), CC0. Alarm, taps, shower, washing machine, radio and doorbell are from the same collection.
+- Siren, heartbeat, cars, crashes, screams, tools and sparks: Sunset Editorial Collection, USC School of Cinematic Arts, on archive.org ([sirens](https://archive.org/details/Red_Library_Sirens), [more sirens](https://archive.org/details/GOLD_TAPE_44_Sirens), [vehicles](https://archive.org/details/SSE_Library_VEHICLES), [human](https://archive.org/details/SSE_Library_HUMAN)), CC0. Alarm, taps, shower, washing machine, radio, doorbell, generator and breaking bulbs are from the same collection.
 - Lettering: Special Elite by Astigmatic and Rock Salt by Sideshow, Apache 2.0. The licence comes with the game.
 - Made with Unity.
