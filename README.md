@@ -7,17 +7,21 @@ A co-op horror game for one to four players on Windows.
 You and up to three friends squat in a boarded-up house. Steal at night, sell it in the morning, and pay what you owe at eight. Every night you owe more. How many can you last?
 
 - Start in the trap house with a pistol each, and share out the crowbar, the bat, the hatchet and the machete.
-- By day, drive your beat-up car down the road to the shops: sell the loot at the pawn shop, buy food, bullets and gas at the gas station, and fix up your place at the hardware store.
+- By day, drive your beat-up car to the stores in town: sell the loot at the pawn shop, buy food, bullets and gas at the gas station, and fix up your place at the hardware store.
+- Buy an SUV or a pickup from the dealer, or put a better engine in the old sedan. A bigger car carries more loot.
+- The jeweler pays more than the pawn shop for watches and gold. Or go there at night and smash the cases. The alarm goes off and the police always come.
 - Make the trap house yours (press B): buy furniture, move everything around, put what you stole on the shelves. Get a storage locker, water, a workbench, or a generator for the lights and the stove.
 - Bigger backpacks, up to 20 slots. You see your own character in the inventory, wounds and all.
 - Come up short once and it's added to the next night. Twice in a row and it's over.
-- A different neighbourhood every game, with around 250 houses, and you can get into every one of them. Ranches, two-story houses, duplexes, basements; a rich part and a run-down part. No two furnished the same.
-- Everyone has a map (press M): where the trap house is, where you are, your friends, the car and the shops.
+- A different town every game, with curved streets, dead ends and around 250 houses, and you can get into every one of them. Ranches, two-story houses, duplexes, basements; a rich part and a run-down part. No two furnished the same.
+- Everyone has a map (press M): where the trap house is, where you are, your friends, the car and the stores.
 - Around a hundred different things to steal, from laptops and jewellery to books, scissors and somebody's mug.
 - Somebody lives in nearly every house, and at night most of them are asleep in bed. Noise wakes them. Some call the cops, some run for the gun in the nightstand. Take it first and they don't have one.
 - Some houses have an alarm. Cut the box outside, rip out the keypad in time, or run.
 - The police come with two, armed. They search the whole house.
 - Turn on the radio, ring the doorbell, run the shower: they'll come and look.
+- The morning after, there's police tape on the houses you hit, a patrol car out front, and your night is on the news.
+- Kill somebody up close and it's on your clothes. People see it and call the police, and no store serves you until you wash it off.
 - People walk the streets and drive past. Talk to them, rob them, fight them, smash up their cars. Cars don't always stop for you.
 - Something out there hears every kill. After a few it comes for you at night, faster and worse every time. You can beat it, but it doesn't die.
 - When it comes near, every light in the house flickers. When it's inside, they all go out.
