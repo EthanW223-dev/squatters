@@ -6,15 +6,17 @@ A co-op horror game for one to four players on Windows.
 
 You and up to three friends squat in a boarded-up house. Steal at night, sell it in the morning, and pay what you owe at eight. Every night you owe more. How many can you last?
 
-- Start in the trap house with a pistol each, and share out the crowbar, the bat, the hatchet and the machete.
-- By day, drive your beat-up car to the stores in town: sell the loot at the pawn shop, buy food, bullets and gas at the gas station, and fix up your place at the hardware store.
+- A town in the mountains, with tall spruces all around. In the morning the fog is so thick that you barely see the next house. Neither do the cops.
+- Start in the trap house without a gun. There's a crowbar, a bat, a hatchet and a machete on the table. Steal your first pistol out of a nightstand, or buy it.
+- By day, drive your beat-up car to the plaza at the edge of town: gas station, pawn shop, hardware store, electronics, pharmacy, liquor store, jeweler and a car dealer, all around one parking lot.
 - Buy an SUV or a pickup from the dealer, or put a better engine in the old sedan. A bigger car carries more loot.
-- The jeweler pays more than the pawn shop for watches and gold. Or go there at night and smash the cases. The alarm goes off and the police always come.
+- The jeweler pays more than the pawn shop for watches and gold, the electronics store more for phones and laptops. Or rob them at night, seven stores in all: smash the glass, empty the shelves, crack the register. The siren goes off and the police always come. Cut the box outside first and you get 45 quiet seconds.
 - Make the trap house yours (press B): buy furniture, move everything around, put what you stole on the shelves. Get a storage locker, water, a workbench, or a generator for the lights and the stove.
-- Bigger backpacks, up to 20 slots. You see your own character in the inventory, wounds and all.
+- Bigger backpacks, up to 20 slots, and your friends see them on your back. You see your own character in the inventory, wounds and all.
+- Save up for the assault rifle: hold the button and it keeps firing.
 - Come up short once and it's added to the next night. Twice in a row and it's over.
 - A different town every game, with curved streets, dead ends and around 250 houses, and you can get into every one of them. Ranches, two-story houses, duplexes, basements; a rich part and a run-down part. No two furnished the same.
-- Everyone has a map (press M): where the trap house is, where you are, your friends, the car and the stores.
+- Everyone has a smartphone: it's your light, and your map (press M). It needs charging, in the car, at an outlet or with a power bank. When something's near, it starts to glitch.
 - Around a hundred different things to steal, from laptops and jewellery to books, scissors and somebody's mug.
 - Somebody lives in nearly every house, and at night most of them are asleep in bed. Noise wakes them. Some call the cops, some run for the gun in the nightstand. Take it first and they don't have one.
 - Some houses have an alarm. Cut the box outside, rip out the keypad in time, or run.
@@ -22,7 +24,7 @@ You and up to three friends squat in a boarded-up house. Steal at night, sell it
 - Turn on the radio, ring the doorbell, run the shower: they'll come and look.
 - The morning after, there's police tape on the houses you hit, a patrol car out front, and your night is on the news.
 - Kill somebody up close and it's on your clothes. People see it and call the police, and no store serves you until you wash it off.
-- People walk the streets and drive past. Talk to them, rob them, fight them, smash up their cars. Cars don't always stop for you.
+- People walk the streets and drive past, and you can see who's in the car. Talk to them, rob them, fight them, smash up their cars. Cars don't always stop for you.
 - Something out there hears every kill. After a few it comes for you at night, faster and worse every time. You can beat it, but it doesn't die.
 - When it comes near, every light in the house flickers. When it's inside, they all go out.
 - The game saves by itself. Go on another day, alone or with your friends. Lose, and it's gone.
